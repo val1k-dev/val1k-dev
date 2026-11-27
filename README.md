@@ -56,7 +56,7 @@ Responsive task management application with CRUD functionality.
 
 Interested in development, collaboration, or building something useful?
 
-**[val1k.dev](https://val1k.dev)**
+[**Portfolio**](https://val1k.dev) · [**Contact**](mailto:bogdirhan@gmail.com)
 
 ---
 
