@@ -12,7 +12,7 @@ I build web applications and digital solutions using modern technologies, with a
 - 🌱 Continuously learning and building new things
 - 🛠️ Focused on practical software and web applications
 - 📍 Based in Finland
-- 
+  
 ### Tech Stack
 
 **Languages & Frontend**
